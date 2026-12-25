@@ -1,13 +1,14 @@
 import { toast } from "sonner";
 import styles from "./SearchBar.module.css";
 
-interface SearchBarProps {
+type SearchBarProps = {
   onSubmit: (query: string) => void;
-}
+};
 
-export default function SearchBar({ onSubmit }: SearchBarProps) {
+export function SearchBar({ onSubmit }: SearchBarProps) {
   const handleFormSubmit = (formData: FormData) => {
-    const query = (formData.get("query") as string).trim();
+    const value = formData.get("query");
+    const query = typeof value === "string" ? value.trim() : "";
 
     if (query === "") {
       toast.error("Please enter your search query.");

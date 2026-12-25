@@ -1,8 +1,8 @@
 import type { Movie } from "@/types/movie";
 
-interface MoviesResponse {
+type MoviesResponse = {
   results: Movie[];
-}
+};
 
 const BASE_URL = "https://api.themoviedb.org/3/search/movie";
 

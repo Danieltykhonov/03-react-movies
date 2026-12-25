@@ -5,12 +5,12 @@ import { X } from "lucide-react";
 import type { Movie } from "@/types/movie";
 import styles from "./MovieModal.module.css";
 
-interface MovieModalProps {
+type MovieModalProps = {
   movie: Movie;
   onClose: () => void;
-}
+};
 
-export default function MovieModal({ movie, onClose }: MovieModalProps) {
+export function MovieModal({ movie, onClose }: MovieModalProps) {
   const titleId = useId();
 
   useEffect(() => {

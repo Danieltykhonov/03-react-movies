@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { toast, Toaster } from "sonner";
-import SearchBar from "@/components/SearchBar/SearchBar";
-import Loader from "@/components/Loader/Loader";
-import ErrorMessage from "@/components/ErrorMessage/ErrorMessage";
-import MovieGrid from "@/components/MovieGrid/MovieGrid";
+import { SearchBar } from "@/components/SearchBar/SearchBar";
+import { Loader } from "@/components/Loader/Loader";
+import { ErrorMessage } from "@/components/ErrorMessage/ErrorMessage";
+import { MovieGrid } from "@/components/MovieGrid/MovieGrid";
+import { MovieModal } from "@/components/MovieModal/MovieModal";
 import { fetchMovies } from "@/services/movieService";
 import type { Movie } from "@/types/movie";
-import MovieModal from "@/components/MovieModal/MovieModal";
 import styles from "./App.module.css";
 
 export function App() {
