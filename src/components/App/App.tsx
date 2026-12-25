@@ -9,7 +9,7 @@ import type { Movie } from "@/types/movie";
 import MovieModal from "@/components/MovieModal/MovieModal";
 import styles from "./App.module.css";
 
-export default function App() {
+export function App() {
   const [movies, setMovies] = useState<Movie[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [isError, setIsError] = useState(false);
